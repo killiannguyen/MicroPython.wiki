@@ -30,9 +30,11 @@ Sa facilité de programmation est du à ses classes et méthodes qui sont un ré
 MicroPython est un langage interpréter contrairement au langage C. Ce qui fait de lui un langage simple d’utilisation. Pour l'utiliser il suffit de brancher le câble USB et pour programmer il suffit de copier le programme dans le fichier texte. On peut également ouvrir un terminal et taper ses commandes directement sur la carte. 
 
 Le programmeur accède simplement à des classes et des méthodes ceci permet pour les programmeurs amateur un faible temps d'investissement. Le MicroPython ouvre des possibilités pour le prototypage rapide et les possibilités d'améliorer la maintenance du code et la portabilité. Micro Python permet de faire clignoter des LEDS sans aucun effort, lire des tensions, faire bouger des moteurs et servo moteurs, jouer du son, écrire/lire des données sur la carte micro SD, établir des communications sans fils (avec un module complémentaire). 
-
+### Fonctionnement de l'interruption
 ![switch](https://cloud.githubusercontent.com/assets/16875999/12568285/fa2d3754-c3c4-11e5-96f7-c84c3ff0370a.png)
 
+### Fonctionnement de l'accéléromètre
+![accel](https://cloud.githubusercontent.com/assets/16875999/12568340/63bdd336-c3c5-11e5-81de-67cddee54d50.png)
 
 Toutes les taches de compilations sont effectuées sur le microcontrôleur
 Le langage C n'inclue pas l'exception des erreurs, les programmeurs doivent donc écrire eux mêmes leurs propres gestions des erreurs. MicroPython comprend l'exception et la gestion d'erreur de python (try exept). Ce qui permet aux programmeurs d'identifier l'erreur assez facilement et de faire son programme plus facilement.

@@ -114,11 +114,12 @@ Par exemple sur la pyboard on utilise principalement la librairie spécifique à
 Avec Micropython nous pouvons utiliser notre carte également comme souris. 
 
 ## Conclusion
-L’utilisation de python pour les systèmes embarqué fait de Micropython un langage de programmation qui peut être utilisé par des amateurs ou bien des professionnels. 
 
-Ce langage est intéressant par ses nombreuses librairies possédant ses classes et méthodes et ainsi de sa grande communauté. 
+Ce langage est intéressant par ses nombreuses librairies possédant ses classes et méthodes et sa possibilité de programmer en assembleur ce qui fais de lui un langage de programmation qui peut être utilisé par les amateurs ou les programmeurs avancés. 
 
 MicroPython est souvent associées à la pyboard mais on peut l’utiliser également sur d’autre carte et sa prend que très peu de temps. 
 
 Avant MicroPython, les personnes utilisaient LUA pour un manque de meilleur choix, MicroPython est maintenant une bonne alternative. 
+
+
 

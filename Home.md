@@ -66,21 +66,26 @@ Cependant Micropython pourrait évoluer dans le temps et les exigences minimales
 L’installation de MicroPython sur une carte disposant d’un Microcontrôleur STM32F4 se fait en quelque ligne et ne devrait pas prendre plus de 2 heures.
 
 Commence par installer la compilation croisée (permet de compiler le programme à destination de la carte STM32f4 Discovery). 
+
 ![image1](https://cloud.githubusercontent.com/assets/16875999/12557757/9de10a08-c38c-11e5-90e5-48fbb2f19de0.png)
 
-Ensuite on installe le GDB (Gnu Project Debugger), le débugger standard du projet GNU. 
+Ensuite on installe le GDB (Gnu Project Debugger), le débugger standard du projet GNU.
+ 
 ![image2](https://cloud.githubusercontent.com/assets/16875999/12557966/95bae96a-c38d-11e5-8b0e-18419e8cb6c6.png)
 
 Ensuite on récupérer et compiler le firmware.
+
 ![image3](https://cloud.githubusercontent.com/assets/16875999/12557993/b8f91726-c38d-11e5-997a-8d29c47ac952.png)
 
 
 Puis on créer un répertoire dedans et on créer le firmware
+
 ![image4](https://cloud.githubusercontent.com/assets/16875999/12558005/c21d8080-c38d-11e5-87fe-7b8e0d436b60.png)
 ![image5](https://cloud.githubusercontent.com/assets/16875999/12558007/c4144946-c38d-11e5-9dad-32580af5f7fa.png)
 
 
 On charge le firmware
+
 ![image6](https://cloud.githubusercontent.com/assets/16875999/12558011/c6afe39a-c38d-11e5-8ba1-8f4dc0fb517e.png)
 ![image7](https://cloud.githubusercontent.com/assets/16875999/12558012/c85df57e-c38d-11e5-93b7-d5aa8f857e72.png)
 ![image8](https://cloud.githubusercontent.com/assets/16875999/12558015/c9f3ea6a-c38d-11e5-8c41-8b7b509df37f.png)

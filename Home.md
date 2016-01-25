@@ -65,7 +65,7 @@ Cependant Micropython pourrait évoluer dans le temps et les exigences minimales
 
 L’installation de MicroPython sur une carte disposant d’un Microcontrôleur STM32F4 se fait en quelque ligne et ne devrait pas prendre plus de 2 heures.
 
-Commence par installer la compilation croisée (permet de compiler le programme à destination de la carte STM32f4 Discovery). 
+Commence par installer la compilation croisée 
 
 ![image1](https://cloud.githubusercontent.com/assets/16875999/12557757/9de10a08-c38c-11e5-90e5-48fbb2f19de0.png)
 

@@ -113,7 +113,7 @@ Par exemple sur la pyboard on utilise principalement la librairie spécifique à
 
 Avec Micropython nous pouvons utiliser notre carte également comme souris. 
 
-![help](https://cloud.githubusercontent.com/assets/16875999/12567681/d1c6fa42-c3c0-11e5-839d-a8c831e517ea.png)
+![help](https://cloud.githubusercontent.com/assets/16875999/12567716/049addc6-c3c1-11e5-9304-9d2a26e61208.png)
 
 ## Conclusion
 

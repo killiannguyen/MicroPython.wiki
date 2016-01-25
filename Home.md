@@ -111,8 +111,6 @@ La librairie de MicroPython s’améliore de plus en plus et nous pouvons nous m
 
 Par exemple sur la pyboard on utilise principalement la librairie spécifique à la pyboard avec comme module pyb. Cette fonction génère plusieurs classe et méthode telle qu’un convertisseur analogique numérique, un accéléromètre, le bus I2C, les led etc…
 
-Avec Micropython nous pouvons utiliser notre carte également comme souris. 
-
 ![help](https://cloud.githubusercontent.com/assets/16875999/12567716/049addc6-c3c1-11e5-9304-9d2a26e61208.png)
 
 ## Conclusion

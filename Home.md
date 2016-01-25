@@ -16,7 +16,7 @@ Le projet à pris une telle ampleur que la version européenne de la NASA s’in
 Le langage python est idéal pour les microcontrôleurs, c’est un langage de haut niveau qui est facile à apprendre et dispose également d’une grande communauté. 
 
 ### Différence entre MicroPython et Python
-MicroPython est du python pour système embarqué. MicroPython ce n’est donc pas 100% de python, il a la même grammaire mais les librairies n’y sont pas toutes. Fournir les bibliothèque complète de python n'a pas de sens, de nombreux module ne sont pas utilisable ou utile pour les micrôcontroleur, De plus, il n'y a pas assez de mémoire pour déployer toute la librairie de python sur les systèmes embarqués.
+MicroPython est du python pour système embarqué. MicroPython ce n’est donc pas 100% de python, il a la même grammaire mais les librairies n’y sont pas toutes. Fournir les bibliothèque complète de python n'a pas de sens, de nombreux module ne sont pas utilisable ou utile pour les micrôcontroleur. De plus, il n'y a pas assez de mémoire pour déployer toute la librairie de python sur les systèmes embarqués.
 
 MicroPython peut être 10 fois plus rapide que python sur les opérations arithmétique que CPython.
 Contrairement aux langages CPython, le MicroPython inclut l’assembleur en ligne ce qui est un avantage pour tous systèmes embarqués.  

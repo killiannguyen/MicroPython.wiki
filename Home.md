@@ -4,7 +4,7 @@
 
 
 ## Introduction
-Créée par Damien George en 2013, MicroPython est une version rapide, optimisée et allégée du langage de programmation Python3 pour système embarquée. L'idée est venu en construisant un Robot Marcheur, il lui fallait donc quelque chose de petit et puissant. 
+Créée par Damien George en 2013, MicroPython est une version rapide, optimisée et allégée du langage de programmation Python3 pour système embarquée. L'idée est venu en construisant un Robot, il lui fallait donc quelque chose de petit et puissant. 
 Damien George a pris environs 700 heure et 6 mois pour effectuer MicroPython, la carte et le langage compris. 
 
 Le projet MicroPython à été lancer sur Kickstarter et dispose donc d’une grande communauté. L'objectif était d'atteindre les 15 000 £, ils ont atteint 100 000 £.  

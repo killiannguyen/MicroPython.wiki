@@ -40,7 +40,7 @@ MicroPython est sous la licence MIT et est disponible librement sous github.
 
 ## MicroPython sur carte
 ### STM32F4
-
+![stm32-f4-discovery-stm32f4-conseil-de-developpement-w-st-link-v2-vert](https://cloud.githubusercontent.com/assets/16875999/12562028/44d0ee26-c3a3-11e5-83ea-a0b3258b334f.jpg)
 A l'heure actuelle MicroPython est destiné aux processeurs ARM, 32 bit. Micro Python est une réécriture complète d'un interpréteur Python conduite pour fonctionner sur des systèmes Microcontrôleur ayant une mémoire RAM et Flash limitée. 
 * STM32F4 - DISCO
  * 168 Mhz

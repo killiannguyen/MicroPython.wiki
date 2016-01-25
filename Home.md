@@ -113,6 +113,8 @@ Par exemple sur la pyboard on utilise principalement la librairie spécifique à
 
 Avec Micropython nous pouvons utiliser notre carte également comme souris. 
 
+![help](https://cloud.githubusercontent.com/assets/16875999/12567634/89b74f7c-c3c0-11e5-91ae-4d964b8b8d37.png)
+
 ## Conclusion
 
 Ce langage est intéressant par ses nombreuses librairies possédant ses classes et méthodes et sa possibilité de programmer en assembleur ce qui fais de lui un langage de programmation qui peut être utilisé par les amateurs ou les programmeurs avancés. 
